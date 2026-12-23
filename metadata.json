@@ -1,0 +1,6 @@
+{
+  "name": "Net Control",
+  "description": "Android router management, real-time monitoring, new-device detection, and per-device speed control for ZTE ZXHN H108N routers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

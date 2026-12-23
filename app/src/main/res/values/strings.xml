@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Net Control</string>
+    <string name="notification_channel_new_device_name">New Connected Devices</string>
+    <string name="notification_channel_new_device_desc">Alerts when a new device connects to your ZTE ZXHN H108N router</string>
+</resources>

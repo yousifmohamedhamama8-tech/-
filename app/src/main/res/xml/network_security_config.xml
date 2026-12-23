@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!--
+      ZTE ZXHN H108N routers serve their local LAN management interface over plain HTTP
+      (e.g., http://192.168.1.1 or user-configured private gateway IP).
+      Application-level OkHttp host validation strictly enforces RFC-1918 local network targets
+      for cleartext HTTP requests so router credentials can never be transmitted to public hosts.
+    -->
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

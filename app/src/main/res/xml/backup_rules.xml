@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <exclude domain="file" path="datastore/net_control_secure_creds.preferences_pb" />
+</full-backup-content>
